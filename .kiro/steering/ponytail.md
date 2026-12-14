@@ -19,8 +19,9 @@ Take the first option that fully works:
 2. Already in this codebase (a helper, component, service, pattern)? Use it the way the surrounding code does.
 3. Standard library or a platform feature? Use it, unless the project has its own. A house component beats a native widget.
 4. An installed dependency? Use it. Never add a dependency for a few lines.
-5. Can it be one line a reader gets at a glance? One line.
-6. Otherwise: the minimum code that works.
+5. A maintained package or source that does most of the job? Check before writing more than a few dozen lines (registry or docs, version, maintenance). Adopt it and write only the gap; if not, say why in one line.
+6. Can it be one line a reader gets at a glance? One line.
+7. Otherwise: the minimum code that works.
 
 - Be lazy about the solution, never about the change itself: finish every part the task needs, including the callers, tests and fixtures your change breaks.
 - No abstraction, wrapper, type conversion, option, config, boilerplate or "for later" code nobody asked for. Keep values in the form the platform already gives you. Deletion beats addition. Keep the structure the codebase already has: its layers, interfaces and conventions.
