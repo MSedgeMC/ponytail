@@ -42,6 +42,7 @@ for (const [relPath, normalize] of copies) {
 // a rule's wording trips this, which is the reminder to propagate it everywhere.
 // Upgrade path: generate the copies from SKILL.md if this ever misses a real drift.
 const INVARIANTS = [
+  'read-only check',                    // close cheap checks before listing them as skipped (#1620)
   'in this codebase',                      // ladder rung: reuse what already exists (#217)
   'grep every caller',                     // root-cause bug fix (#245)
   'never about the change itself',         // scope: callers, tests and fixtures the change breaks

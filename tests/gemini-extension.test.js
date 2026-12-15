@@ -33,6 +33,7 @@ const GEMINI_AUTO_HOOKS = 'hooks/hooks.json';
 // contextFileName points at must actually carry the rules, not just exist.
 const RULE_INVARIANTS = [
   'lazy senior',
+  'read-only check',
   'validation at trust boundaries',
   'shortcut: <the limit>, <when to upgrade>',
 ];
